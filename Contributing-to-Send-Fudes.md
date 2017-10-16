@@ -8,15 +8,15 @@ For this project we have 4 main branches:
 
 All new contributions should branch from master and push into Development. 
 
-Example git-flow:
+### Example git-flow:
 1. Create a branch from master
-```bash
+```
 git checkout -b feature/<your-feature>
 ```
 2. Make you changes
 3. Add all you required changes to the stream
-```bash
-Add specific file changes
+```
+// Add specific file changes
 git add <file-name> <file-name-2> <file-name-3>
 
 or
@@ -24,7 +24,7 @@ or
 git add .
 ```
 4. Commit your changes
-```bash
+```
 git commit -m "description of changes"
 ```
 5. push your changes remotely
